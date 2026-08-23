@@ -1,2 +1,84 @@
-# Registre des identifiants du projet
-entries: []
+# Registre des identifiants du projet HashCode Founder Lab
+#
+# Source de vérité des identifiants officiels (voir nomenclature/standard.md, section 12).
+# Tout identifiant officiel doit d'abord être enregistré ici.
+# Un identifiant n'est jamais réutilisé, même après suppression ou archivage de l'objet.
+#
+# Les champs name, version et status sont des métadonnées : ils peuvent évoluer
+# sans jamais modifier l'identifiant (standard.md, sections 2 et 25).
+schema_version: 1.0
+
+entries:
+  # --- Programme -----------------------------------------------------------
+  - id: HFL-KDQ-01
+    type: program
+    name: Knowledge, Documentation & Quality
+    version: 1.0
+    status: draft
+
+  # --- Séances -------------------------------------------------------------
+  - id: HFL-KDQ-01-S01
+    type: session
+    name: Cadrage
+    parent: HFL-KDQ-01
+    version: 1.0
+    status: draft
+
+  - id: HFL-KDQ-01-S02
+    type: session
+    parent: HFL-KDQ-01
+    version: 1.0
+    status: draft
+
+  - id: HFL-KDQ-01-S03
+    type: session
+    parent: HFL-KDQ-01
+    version: 1.0
+    status: draft
+
+  - id: HFL-KDQ-01-S04
+    type: session
+    parent: HFL-KDQ-01
+    version: 1.0
+    status: draft
+
+  - id: HFL-KDQ-01-S05
+    type: session
+    parent: HFL-KDQ-01
+    version: 1.0
+    status: draft
+
+  - id: HFL-KDQ-01-S06
+    type: session
+    parent: HFL-KDQ-01
+    version: 1.0
+    status: draft
+
+  # --- Livrables -----------------------------------------------------------
+  - id: HFL-KDQ-01-LIV01
+    type: deliverable
+    name: Bibliothèque de 10 prompts utiles
+    parent: HFL-KDQ-01
+    version: 1.0
+    status: draft
+
+  - id: HFL-KDQ-01-LIV02
+    type: deliverable
+    name: Checklist QA
+    parent: HFL-KDQ-01
+    version: 1.0
+    status: draft
+
+  - id: HFL-KDQ-01-LIV03
+    type: deliverable
+    name: Squelette du guide d'intégration
+    parent: HFL-KDQ-01
+    version: 1.0
+    status: draft
+
+  - id: HFL-KDQ-01-LIV04
+    type: deliverable
+    name: Modèle de journal de bord
+    parent: HFL-KDQ-01
+    version: 1.0
+    status: draft
